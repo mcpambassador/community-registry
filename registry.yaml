@@ -2882,6 +2882,33 @@ mcps:
   version: 1.0.0
   package_integrity:
     npm: sha512-MUpWVErDDZji+pNVeR638aJVjvh/gMHE1LmvdL+B+cBBjpCmA5AK7XIcv5xkgTm+0+rqCDJmHo4J6DSc2WlMsg==
+- name: worklittle-jobs
+  display_name: Worklittle Jobs
+  description: Search 7.5M+ open jobs from over 52,000 company career pages by title,
+    location, salary and visa sponsorship, and apply to jobs for the user from their
+    connected Worklittle account. Search tools work with no sign-in.
+  icon_url: https://worklittle.com/logo.png
+  transport_type: http
+  config:
+    url: https://mcp.worklittle.com/
+  auth_type: oauth2
+  oauth_config:
+    auth_url: https://api.worklittle.com/oauth/authorize
+    token_url: https://api.worklittle.com/oauth/token
+    revocation_url: https://api.worklittle.com/oauth/revoke
+    scopes: jobs:read jobs:apply jobs:apply_with_ai
+  isolation_mode: per_user
+  requires_user_credentials: false
+  tags:
+  - jobs
+  - careers
+  - search
+  category: Data & Search
+  repository_url: https://github.com/worklittle/jobs-mcp
+  documentation_url: https://docs.worklittle.com/mcp
+  maintainer: Worklittle
+  verified: false
+  version: 1.2.1
 - name: youtube-transcript
   display_name: YouTube Transcripts
   description: Retrieves transcripts for given YouTube video URLs
