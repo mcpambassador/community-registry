@@ -125,6 +125,27 @@ mcps:
   version: 1.0.0
   maintainer: Alpha Vantage
   verified: true
+- name: altworthy
+  display_name: Altworthy
+  description: Find alternatives to Big Tech apps and compare up to four products by owner, price and licensing. Check dated sources for verified facts. Lookups are free. Submissions and corrections require OAuth.
+  icon_url: "https://altworthy.com/icon-512.png"
+  transport_type: http
+  config:
+    url: "https://altworthy.com/mcp"
+  auth_type: none
+  requires_user_credentials: false
+  isolation_mode: shared
+  tags:
+  - alternatives
+  - software
+  - ownership
+  - research
+  category: Productivity
+  repository_url: "https://github.com/robertkeus/altworthy-mcp"
+  documentation_url: "https://altworthy.com/agents"
+  maintainer: Scheduled B.V.
+  verified: false
+  version: 1.0.0
 - name: arxiv-mcp-server
   display_name: ArXiv
   description: "The ArXiv MCP Server provides a comprehensive bridge between AI assistants\
